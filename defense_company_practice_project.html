@@ -1,5 +1,19 @@
 <head>
   <title>barq</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Michroma&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap"
+    rel="stylesheet"
+  />
 </head>
 
 <style>
@@ -9,32 +23,52 @@
   }
 
   body {
-    background-color: black;
+    background-color: #e9ecef;
   }
   .title-main {
     font-size: 50px;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    color: rgb(255, 255, 255);
+    font-family: "Michroma", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #242424;
   }
 
   .sub-title {
     font-size: 50px;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: aqua;
+    font-family: "Roboto Flex", sans-serif;
+    color: black;
   }
 
   .sub-para {
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 0, 0);
+    font-family: "Michroma", sans-serif;
   }
 
   .download-btn {
     padding: 10px 20px;
-    color: black;
-    background-color: aqua;
+    color: white;
+    background-color: #343a40;
     border: none;
     border-radius: 2px;
     cursor: pointer;
+    transition:
+      background-color 0.3s,
+      color 0.3s,
+      box-shadow 0.3s;
+  }
+
+  .download-btn:active {
+    opacity: 0.7s;
+  }
+
+  .download-btn:hover {
+    background-color: #343a40;
+    color: red;
+    box-shadow: 2px 2px 14px;
+  }
+
+  .download-btn:active {
+    opacity: 0.8;
   }
 
   .title-main,
@@ -44,15 +78,13 @@
     margin-left: 10px;
     margin-top: 10px;
     margin-bottom: 10px;
+    font-family: "Michroma", sans-serif;
   }
 </style>
 
 <p class="title-main">Weapon systems for</p>
-
 <p class="sub-title">Patriots</p>
-
 <p class="sub-para">
   The ultimate autonomous weapons for defending your country
 </p>
-
 <button class="download-btn">Order</button>
