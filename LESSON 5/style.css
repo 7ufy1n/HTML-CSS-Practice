@@ -1,0 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+p {
+    font-family: "IBM Plex Sans", sans-serif;
+
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  .video-title {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 18px;
+    width: 300px;
+    line-height: 24px;
+    margin-bottom: 5px;
+  }
+
+  .video-stats {
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+    margin-bottom: 20px;
+  }
+
+  .video-author {
+    margin-bottom: 20px;
+  }
+
+  .video-paragraph {
+    width: 300px;
+    line-height: 20px;
+    margin-bottom: 100px;
+  }
+
+  .apple-text {
+    margin-bottom: 50px;
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    background-color: rgb(227, 65, 64);
+  }
+
+  .underlined-text {
+   cursor: pointer;
+   text-decoration: underline;
+  }
